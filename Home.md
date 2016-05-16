@@ -54,6 +54,7 @@
       - cython
       - numba
       - jedi
+      - numpydoc
   - Install the following packages through pip:
       - grip
       - epc
