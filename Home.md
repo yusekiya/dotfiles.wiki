@@ -55,6 +55,7 @@
       - numba
       - jedi
       - numpydoc
+      - pylint
   - Install the following packages through pip:
       - grip
       - epc
