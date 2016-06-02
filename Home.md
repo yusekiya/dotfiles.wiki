@@ -126,3 +126,9 @@
   ```bash
   $ curl -L -o ~/bin/gomi.exe https://github.com/b4b4r07/gomi/releases/download/v0.1.6/gomi_windows_amd64.exe
   ```
+
+## OS X
+See [here][1].
+
+<!-- References -->
+[1]: https://github.com/yusekiya/mac_setup/blob/master/README.md
