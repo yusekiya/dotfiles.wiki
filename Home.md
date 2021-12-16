@@ -2,6 +2,8 @@
 
 ## Windows (WSL2)
 
+### Set up WSL2
+
 1. Start PowerShell as administrator
 2. Install WSL with `wsl --install`
 3. Reboot by following the instruction
@@ -12,7 +14,7 @@
     memory=<memsize such as 4GB>
     ```
 
-## Install VSCode
+### Install VSCode
 
 1. Download installer from the official site
 2. Install VSCode
@@ -20,14 +22,14 @@
 4. Install git (for GitLens extension)
 5. Turn on Settings Sync
 
-## Set up Windows Terminal
+### Set up Windows Terminal
 
 1. Open settings from the down button next to the "create tab" button
 2. Change `defaultProfile` to Ubuntu's guid
 3. Add `"startingDirectory": "//wsl$/Ubuntu/home/<username>"` to the profile for Ubuntu
 4. Edit the profile if necessary
 
-### Example of Ubuntu profile
+#### Example of Ubuntu profile
 
 ```javascript
 // In the `profiles` section
@@ -55,7 +57,7 @@
 ```
 
 
-### Example of color scheme
+#### Example of color scheme
 
 ```javascript
 // In the `schemes` list
