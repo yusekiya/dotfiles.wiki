@@ -1,4 +1,93 @@
 # How to setup
+
+## Windows (WSL2)
+
+1. Start PowerShell as administrator
+2. Install WSL with `wsl --install`
+3. Reboot by following the instruction
+4. Setup ubuntu on WSL
+5. (Optional) Lift memory limit; add the following lines to `C:\Users\<username>\.wslconfig`
+    ```
+    [wsl2]
+    memory=<memsize such as 4GB>
+    ```
+
+## Install VSCode
+
+1. Download installer from the official site
+2. Install VSCode
+3. Reboot to make "code" command available
+4. Install git (for GitLens extension)
+5. Turn on Settings Sync
+
+## Set up Windows Terminal
+
+1. Open settings from the down button next to the "create tab" button
+2. Change `defaultProfile` to Ubuntu's guid
+3. Add `"startingDirectory": "//wsl$/Ubuntu/home/<username>"` to the profile for Ubuntu
+4. Edit the profile if necessary
+
+### Example of Ubuntu profile
+
+```javascript
+// In the `profiles` section
+{
+    "guid": "{..omitted..}",
+    "hidden": false,
+    "name": "Ubuntu",
+    "source": "Windows.Terminal.Wsl",
+    "startingDirectory": "//wsl$/Ubuntu/home/<username>",
+    // "font": {
+    //     "face": "Fira Code",
+    //     "size": 10,
+    //     "weight": "normal"
+    // },
+    "fontFace": "Fira Code",
+    "fontSize": 10,
+    "antialiasingMode": "cleartype",
+    "useAcrylic": true,
+    "padding" : "5, 10, 5, 5",
+    "acrylicOpacity": 0.8,
+    "cursorShape": "filledBox",
+    "cursorColor" : "#ffffff",
+    "colorScheme": "Nord"
+}
+```
+
+
+### Example of color scheme
+
+```javascript
+// In the `schemes` list
+{
+    "name" : "Nord",
+
+    "background": "#2E3440",
+    "foreground": "#E5E9F0",
+
+    "cursorColor": "#EBCB8B",
+    "selectionBackground": "#434C5E",
+
+    "black": "#3B4252",
+    "blue": "#81A1C1",
+    "cyan": "#88C0D0",
+    "green": "#8FBCBB",
+    "purple": "#B48EAD",
+    "red": "#BF616A",
+    "white": "#D8DEE9",
+    "yellow": "#EBCB8B",
+
+    "brightBlack": "#3B4252",
+    "brightBlue": "#5E81AC",
+    "brightCyan": "#88C0D0",
+    "brightGreen": "#A3BE8C",
+    "brightPurple": "#B48EAD",
+    "brightRed": "#D08770",
+    "brightWhite": "#E5E9F0",
+    "brightYellow": "#EBCB8B"
+}
+```
+
 ## windows (MSYS2)
 ### Copy config files to home directory
 - Install msys2 under the C: drive
