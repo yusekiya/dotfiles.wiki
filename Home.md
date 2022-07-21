@@ -25,9 +25,10 @@
 ### Set up Windows Terminal
 
 1. Open settings from the down button next to the "create tab" button
-2. Change `defaultProfile` to Ubuntu's guid
-3. Add `"startingDirectory": "//wsl$/Ubuntu/home/<username>"` to the profile for Ubuntu
-4. Edit the profile if necessary
+2. Create profile for Ubuntu
+3. Change the default profile to Ubuntu
+4. Change Starting Directory for the Ubuntu profile to "\\wsl$\Ubuntu\home\<username>"`
+5. Change font, color scheme, and so on.
 
 #### Example of Ubuntu profile
 
@@ -38,7 +39,7 @@
     "hidden": false,
     "name": "Ubuntu",
     "source": "Windows.Terminal.Wsl",
-    "startingDirectory": "//wsl$/Ubuntu/home/<username>",
+    "startingDirectory": "\\\\wsl$\\Ubuntu\\home\\<username>",
     // "font": {
     //     "face": "Fira Code",
     //     "size": 10,
